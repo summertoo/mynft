@@ -1,0 +1,9 @@
+# 发布 package id
+0xea23c3a2ab88ea1e0b980a6ba4232238f10e010ffe32039300f5a339fd997eb4
+
+
+# NFT 地址
+0x4d0eecadd8fa227d2d844b156057fdac0337809050bf83d049ec699986f005cf
+
+# NFT 类型
+0xea23c3a2ab88ea1e0b980a6ba4232238f10e010ffe32039300f5a339fd997eb4::testnet_nft::TestnetNFT
